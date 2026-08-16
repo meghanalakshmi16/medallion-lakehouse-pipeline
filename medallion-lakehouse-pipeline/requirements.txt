@@ -1,0 +1,4 @@
+pyspark==4.1.1
+delta-spark==4.3.1  # only needed if USE_DELTA=True in src/spark_session.py
+pytest==8.3.3
+apache-airflow==2.10.2  # only needed to actually run the DAG; not required to read/run the pipeline scripts

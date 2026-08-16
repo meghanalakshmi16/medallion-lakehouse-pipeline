@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/delta/
+data/raw/*.csv
+spark-warehouse/
+*.log
+.DS_Store
